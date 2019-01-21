@@ -6,3 +6,13 @@ $ cd ~/catkin_ws
 $ catkin_make
 ```
 O comando acima irá construir todos os pacotes localizados em `~/catkin_ws/src`. Os comandos equivalentes para fazer isso manualmente seriam:
+```shell
+$ cd ~/catkin_ws
+$ cd src
+$ catkin_init_workspace
+$ cd ..
+$ mkdir build
+$ cd build
+$ cmake ../src -DCMAKE_INSTALL_PREFIX=../install -DCATKIN_DEVEL_PREFIX=../devel
+$ make
+```
