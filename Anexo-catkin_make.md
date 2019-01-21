@@ -16,3 +16,7 @@ $ cd build
 $ cmake ../src -DCMAKE_INSTALL_PREFIX=../install -DCATKIN_DEVEL_PREFIX=../devel
 $ make
 ```
+Se você gostaria de construir pacotes específicos no espaço de trabalho, invoque o seguinte na raiz do seu espaço de trabalho:
+```shell
+$ catkin_make -DCATKIN_WHITELIST_PACKAGES="pacote1;pacote2;"
+```
