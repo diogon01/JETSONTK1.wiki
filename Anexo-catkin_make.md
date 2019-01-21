@@ -1,7 +1,8 @@
 **catkin_make** é uma ferramenta de conveniência para construir código em um espaço de trabalho catkin. O catkin_make segue o layout padrão de um espaço de trabalho catkin, conforme descrito no REP-128.[REP-128](http://ros.org/reps/rep-0128.html)
 ### Uso
-Você deve sempre chamar **catkin_make** na raiz do seu espaço de trabalho **catkin**, supondo que seu espaço de trabalho **catkin** está em `~ / catkin_ws`:
+Você deve sempre chamar **catkin_make** na raiz do seu espaço de trabalho **catkin**, supondo que seu espaço de trabalho **catkin** está em `~ /catkin_ws`:
 ```shell
 $ cd ~/catkin_ws
 $ catkin_make
 ```
+O comando acima irá construir todos os pacotes localizados em `~/catkin_ws/src`. Os comandos equivalentes para fazer isso manualmente seriam:
