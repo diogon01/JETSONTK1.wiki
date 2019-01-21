@@ -1,0 +1,1 @@
+catkin_make é uma ferramenta de conveniência para construir código em um espaço de trabalho catkin. O catkin_make segue o layout padrão de um espaço de trabalho catkin, conforme descrito no REP-128.
