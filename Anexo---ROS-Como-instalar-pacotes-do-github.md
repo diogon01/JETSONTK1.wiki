@@ -9,3 +9,6 @@ Em seguida, clone o repositório usando:
 git clone -b <branch> <address>
 ```
 Por exemplo, se você estiver procurando executá-lo em ros-indigo, seu comando poderia se parecer com:
+```shell
+git clone -b indigo https://github.com/ros-perception/image_pipeline.git
+```
