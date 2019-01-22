@@ -20,3 +20,4 @@ Se você gostaria de construir pacotes específicos no espaço de trabalho, invo
 ```shell
 $ catkin_make -DCATKIN_WHITELIST_PACKAGES="pacote1;pacote2;"
 ```
+Se você quiser reverter para a construção de todos os pacotes, faça o seguinte:
