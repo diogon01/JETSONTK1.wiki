@@ -12,3 +12,8 @@ Por exemplo, se você estiver procurando executá-lo em ros-indigo, seu comando 
 ```shell
 git clone -b indigo https://github.com/ros-perception/image_pipeline.git
 ```
+Depois de concluído, faça o seguinte:
+```shell
+cd ~/catkin_ws 
+catkin_make
+```
